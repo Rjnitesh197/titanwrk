@@ -1,3 +1,4 @@
 sun 
 moon
-star
+sea
+ocean
